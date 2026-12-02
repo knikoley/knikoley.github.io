@@ -1,0 +1,1379 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>帮姐姐疏通下水管_家庭管道疏通技巧_下水道维护指南</title>
+  <meta name="description" content="帮姐姐疏通下水管提供家庭下水管疏通方法、厨房卫生间堵塞处理技巧、管道养护知识，适合租房族、家庭主妇和物业新手参考学习。">
+  <meta name="keywords" content="下水管疏通,管道堵塞,厨房下水道,卫生间地漏,管道养护">
+  <style>
+    :root {
+      --color-bg: #f6f3ef;
+      --color-panel: #ffffff;
+      --color-panel-soft: #fdf9f5;
+      --color-ink: #2d2a26;
+      --color-ink-soft: #5c5650;
+      --color-muted: #8a827a;
+      --color-line: #e3ddd5;
+      --color-brand: #0f6b5c;
+      --color-brand-dark: #0b4f44;
+      --color-accent: #e07a3f;
+      --color-accent-soft: #fbe9dd;
+      --color-gold: #c9a227;
+      --color-tag-bg: #eef4f1;
+      --color-tag-ink: #0f6b5c;
+      --radius-sm: 6px;
+      --radius-md: 12px;
+      --radius-lg: 18px;
+      --shadow-sm: 0 1px 2px rgba(45, 42, 38, 0.06);
+      --shadow-md: 0 4px 16px rgba(45, 42, 38, 0.08);
+      --font-sans: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", system-ui, sans-serif;
+      --container: 1320px;
+      --announce-h: 38px;
+      --header-h: 64px;
+    }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      font-family: var(--font-sans);
+      background: var(--color-bg);
+      color: var(--color-ink);
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a { color: inherit; text-decoration: none; }
+    a:hover { color: var(--color-brand); }
+
+    img { display: block; max-width: 100%; height: auto; }
+
+    h1, h2, h3, h4 {
+      line-height: 1.35;
+      margin: 0;
+      font-weight: 700;
+      letter-spacing: 0.01em;
+    }
+
+    p { margin: 0 0 1em; }
+
+    ul { padding-left: 1.2em; }
+
+    /* ============ 吸顶公告 + 页头 ============ */
+    .top-fixed {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .announce-bar {
+      height: var(--announce-h);
+      background: var(--color-brand-dark);
+      color: #e9f3f0;
+      font-size: 13px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0 16px;
+      letter-spacing: 0.02em;
+    }
+    .announce-bar strong { color: #ffd9a8; font-weight: 600; margin: 0 4px; }
+
+    .site-header {
+      height: var(--header-h);
+      background: rgba(255,255,255,0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--color-line);
+      display: flex;
+      align-items: center;
+    }
+
+    .header-inner {
+      width: min(100% - 40px, var(--container));
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      gap: 28px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 800;
+      font-size: 18px;
+      color: var(--color-brand-dark);
+      flex-shrink: 0;
+    }
+
+    .brand-mark {
+      width: 34px;
+      height: 34px;
+      border-radius: 9px;
+      background: var(--color-brand);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+
+    .brand-mark svg { width: 22px; height: 22px; display: block; }
+
+    .main-nav {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      flex-wrap: wrap;
+      font-size: 14.5px;
+    }
+    .main-nav a {
+      padding: 7px 12px;
+      border-radius: 999px;
+      color: var(--color-ink-soft);
+      font-weight: 500;
+      white-space: nowrap;
+    }
+    .main-nav a:hover {
+      background: var(--color-tag-bg);
+      color: var(--color-brand-dark);
+    }
+
+    .header-cta {
+      margin-left: auto;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-shrink: 0;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      border-radius: 999px;
+      padding: 9px 18px;
+      font-size: 14px;
+      font-weight: 600;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: 0.18s ease;
+      font-family: inherit;
+    }
+    .btn-primary { background: var(--color-brand); color: #fff; }
+    .btn-primary:hover { background: var(--color-brand-dark); color: #fff; }
+    .btn-outline { border-color: var(--color-line); background: #fff; color: var(--color-ink-soft); }
+    .btn-outline:hover { border-color: var(--color-brand); color: var(--color-brand-dark); }
+
+    /* ============ 布局 ============ */
+    .container {
+      width: min(100% - 40px, var(--container));
+      margin: 0 auto;
+    }
+
+    .layout-3col {
+      display: grid;
+      grid-template-columns: 176px minmax(0, 1fr) 240px;
+      gap: 28px;
+      padding: 30px 0 10px;
+      align-items: start;
+    }
+
+    .sidebar-left { position: sticky; top: calc(var(--announce-h) + var(--header-h) + 16px); }
+    .sidebar-right { position: sticky; top: calc(var(--announce-h) + var(--header-h) + 16px); }
+
+    /* ============ 首屏 ============ */
+    .hero {
+      background: linear-gradient(160deg, #0f6b5c 0%, #0b4f44 60%, #083a32 100%);
+      color: #eef7f4;
+      border-radius: var(--radius-lg);
+      padding: 38px 36px 34px;
+      position: relative;
+      overflow: hidden;
+      margin-bottom: 30px;
+    }
+    .hero::after {
+      content: "";
+      position: absolute;
+      right: -90px;
+      top: -90px;
+      width: 340px;
+      height: 340px;
+      border-radius: 50%;
+      background: radial-gradient(circle at 35% 35%, rgba(255,217,168,0.32), transparent 65%);
+      pointer-events: none;
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+      gap: 30px;
+      align-items: center;
+      position: relative;
+      z-index: 1;
+    }
+    .hero h1 {
+      font-size: clamp(28px, 3.6vw, 42px);
+      color: #fff;
+      letter-spacing: 0.02em;
+      margin-bottom: 14px;
+    }
+    .hero-lead {
+      color: #cfe6e0;
+      font-size: 15.5px;
+      max-width: 46ch;
+      margin-bottom: 22px;
+    }
+    .hero-actions { display: flex; gap: 12px; flex-wrap: wrap; }
+    .hero .btn-outline {
+      background: transparent;
+      border-color: rgba(255,255,255,0.4);
+      color: #fff;
+    }
+    .hero .btn-outline:hover { background: rgba(255,255,255,0.12); color: #fff; }
+    .hero .btn-primary { background: var(--color-accent); color: #fff; }
+    .hero .btn-primary:hover { background: #c96a34; }
+
+    .hero-visual {
+      position: relative;
+      min-height: 190px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .hero-visual svg { width: 100%; max-width: 280px; height: auto; }
+
+    .hero-stats {
+      display: flex;
+      gap: 26px;
+      margin-top: 26px;
+      flex-wrap: wrap;
+    }
+    .hero-stat strong { display: block; font-size: 22px; color: #ffd9a8; line-height: 1.2; }
+    .hero-stat span { font-size: 12.5px; color: #b6d4cd; }
+
+    /* ============ 通用板块 ============ */
+    .panel {
+      background: var(--color-panel);
+      border: 1px solid var(--color-line);
+      border-radius: var(--radius-md);
+      padding: 22px 22px;
+      margin-bottom: 22px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .section-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 16px;
+      border-bottom: 1px solid var(--color-line);
+      padding-bottom: 10px;
+    }
+    .section-head h2 {
+      font-size: 19px;
+      color: var(--color-ink);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .section-head h2::before {
+      content: "";
+      width: 5px;
+      height: 18px;
+      border-radius: 3px;
+      background: var(--color-accent);
+      display: inline-block;
+    }
+    .section-head .more {
+      font-size: 13px;
+      color: var(--color-muted);
+      white-space: nowrap;
+    }
+
+    .tag {
+      display: inline-block;
+      font-size: 11.5px;
+      padding: 2px 9px;
+      border-radius: 999px;
+      background: var(--color-tag-bg);
+      color: var(--color-tag-ink);
+      font-weight: 600;
+      line-height: 1.6;
+      white-space: nowrap;
+    }
+    .tag-accent { background: var(--color-accent-soft); color: #a8511c; }
+
+    .muted { color: var(--color-muted); }
+    .small { font-size: 12.5px; }
+
+    /* 左侧频道 */
+    .channel-nav { list-style: none; padding: 0; margin: 0; }
+    .channel-nav li + li { border-top: 1px dashed var(--color-line); }
+    .channel-nav a {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 10px 4px;
+      font-size: 14px;
+      color: var(--color-ink-soft);
+      font-weight: 500;
+    }
+    .channel-nav a:hover { color: var(--color-brand); padding-left: 8px; transition: 0.15s; }
+    .channel-nav .count { font-size: 11.5px; color: var(--color-muted); }
+
+    .side-title {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--color-muted);
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+
+    /* 概览 */
+    .overview-text { font-size: 15px; color: var(--color-ink-soft); }
+    .overview-text strong { color: var(--color-ink); }
+
+    /* 卡片网格 */
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+    }
+    .card {
+      border: 1px solid var(--color-line);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      background: var(--color-panel-soft);
+      display: flex;
+      flex-direction: column;
+      transition: box-shadow 0.2s ease, transform 0.2s ease;
+    }
+    .card:hover { box-shadow: var(--shadow-md); transform: translateY(-2px); }
+    .card-img { width: 100%; height: 132px; object-fit: cover; }
+    .card-body { padding: 14px 15px 16px; display: flex; flex-direction: column; gap: 7px; flex: 1; }
+    .card-title { font-size: 15.5px; font-weight: 700; color: var(--color-ink); }
+    .card-desc { font-size: 13px; color: var(--color-ink-soft); line-height: 1.65; }
+    .card-meta {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      font-size: 12px;
+      color: var(--color-muted);
+      margin-top: auto;
+      padding-top: 6px;
+    }
+    .card-meta .dot { width: 4px; height: 4px; border-radius: 50%; background: var(--color-line); }
+
+    /* 更新列表 */
+    .update-list { list-style: none; padding: 0; margin: 0; }
+    .update-list li {
+      display: flex;
+      gap: 12px;
+      padding: 11px 0;
+      border-bottom: 1px dashed var(--color-line);
+      font-size: 14px;
+      align-items: flex-start;
+    }
+    .update-list li:last-child { border-bottom: none; }
+    .update-time { color: var(--color-muted); font-size: 12.5px; white-space: nowrap; min-width: 62px; padding-top: 2px; }
+    .update-name { font-weight: 600; color: var(--color-ink); }
+    .update-desc { color: var(--color-ink-soft); font-size: 13px; }
+
+    /* 分类入口 */
+    .cat-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 12px;
+    }
+    .cat-item {
+      display: block;
+      background: var(--color-panel-soft);
+      border: 1px solid var(--color-line);
+      border-radius: var(--radius-sm);
+      padding: 14px 13px;
+      transition: 0.18s;
+    }
+    .cat-item:hover { border-color: var(--color-brand); background: #fff; color: var(--color-brand-dark); }
+    .cat-item strong { display: block; font-size: 14.5px; margin-bottom: 4px; }
+    .cat-item span { font-size: 12px; color: var(--color-muted); }
+
+    /* 深度解析 */
+    .deep h3 {
+      font-size: 16.5px;
+      margin: 22px 0 10px;
+      color: var(--color-brand-dark);
+      padding-left: 12px;
+      border-left: 3px solid var(--color-accent);
+    }
+    .deep h3:first-of-type { margin-top: 6px; }
+    .deep p { font-size: 14.5px; color: var(--color-ink-soft); }
+    .deep ul { font-size: 14.5px; color: var(--color-ink-soft); margin-bottom: 1em; }
+    .deep li { margin-bottom: 6px; }
+
+    .compare-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13.5px;
+      margin: 12px 0 18px;
+    }
+    .compare-table th, .compare-table td {
+      border: 1px solid var(--color-line);
+      padding: 9px 12px;
+      text-align: left;
+      vertical-align: top;
+    }
+    .compare-table th { background: var(--color-tag-bg); color: var(--color-brand-dark); font-weight: 600; }
+    .compare-table td { color: var(--color-ink-soft); }
+
+    /* 体验指南 */
+    .guide-steps { counter-reset: step; list-style: none; padding: 0; margin: 0; }
+    .guide-steps li {
+      position: relative;
+      padding: 0 0 16px 46px;
+      font-size: 14px;
+      color: var(--color-ink-soft);
+    }
+    .guide-steps li::before {
+      counter-increment: step;
+      content: counter(step);
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      background: var(--color-brand);
+      color: #fff;
+      font-weight: 700;
+      font-size: 14px;
+      display: grid;
+      place-items: center;
+    }
+    .guide-steps strong { color: var(--color-ink); }
+
+    /* FAQ */
+    details.faq {
+      border: 1px solid var(--color-line);
+      border-radius: var(--radius-sm);
+      padding: 0 14px;
+      margin-bottom: 10px;
+      background: var(--color-panel-soft);
+    }
+    details.faq[open] { background: #fff; border-color: var(--color-brand); }
+    details.faq summary {
+      cursor: pointer;
+      padding: 13px 0;
+      font-weight: 600;
+      font-size: 14.5px;
+      color: var(--color-ink);
+      list-style: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    details.faq summary::-webkit-details-marker { display: none; }
+    details.faq summary::after {
+      content: "+";
+      font-size: 18px;
+      color: var(--color-brand);
+      font-weight: 400;
+      transition: transform 0.2s;
+    }
+    details.faq[open] summary::after { content: "−"; }
+    details.faq .faq-answer { padding: 0 0 14px; font-size: 14px; color: var(--color-ink-soft); }
+
+    /* 评论 */
+    .comment-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 14px; }
+    .comment {
+      display: flex;
+      gap: 12px;
+      font-size: 14px;
+      padding-bottom: 14px;
+      border-bottom: 1px dashed var(--color-line);
+    }
+    .comment:last-child { border-bottom: none; padding-bottom: 0; }
+    .avatar {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background: var(--color-tag-bg);
+      color: var(--color-brand-dark);
+      font-weight: 700;
+      font-size: 14px;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+    .comment-body { flex: 1; }
+    .comment-head { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; margin-bottom: 2px; }
+    .comment-name { font-weight: 700; font-size: 13.5px; color: var(--color-ink); }
+    .comment-date { font-size: 12px; color: var(--color-muted); }
+    .comment-text { color: var(--color-ink-soft); font-size: 13.5px; }
+
+    /* 资讯 */
+    .news-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 14px; }
+    .news-item {
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+      padding-bottom: 14px;
+      border-bottom: 1px dashed var(--color-line);
+    }
+    .news-item:last-child { border-bottom: none; padding-bottom: 0; }
+    .news-thumb { width: 92px; height: 64px; border-radius: var(--radius-sm); object-fit: cover; flex-shrink: 0; }
+    .news-body h4 { font-size: 14.5px; margin-bottom: 3px; }
+    .news-body h4 a:hover { color: var(--color-brand); }
+    .news-body p { font-size: 13px; color: var(--color-ink-soft); margin-bottom: 4px; }
+    .news-date { font-size: 12px; color: var(--color-muted); }
+
+    /* 相关推荐标签 */
+    .tag-cloud { display: flex; flex-wrap: wrap; gap: 9px; }
+    .tag-cloud a {
+      font-size: 13px;
+      padding: 6px 13px;
+      border-radius: 999px;
+      border: 1px solid var(--color-line);
+      background: var(--color-panel-soft);
+      color: var(--color-ink-soft);
+      transition: 0.15s;
+    }
+    .tag-cloud a:hover { border-color: var(--color-brand); color: var(--color-brand-dark); background: #fff; }
+
+    /* 侧栏榜单 */
+    .rank-list { list-style: none; padding: 0; margin: 0; }
+    .rank-list li {
+      display: flex;
+      gap: 10px;
+      align-items: baseline;
+      font-size: 13.5px;
+      padding: 8px 0;
+      border-bottom: 1px dashed var(--color-line);
+    }
+    .rank-list li:last-child { border-bottom: none; }
+    .rank-no {
+      font-weight: 800;
+      font-size: 13px;
+      color: var(--color-muted);
+      min-width: 20px;
+    }
+    .rank-list li:nth-child(-n+3) .rank-no { color: var(--color-accent); }
+    .rank-list a { color: var(--color-ink-soft); }
+    .rank-list a:hover { color: var(--color-brand); }
+    .rank-heat { margin-left: auto; font-size: 11.5px; color: var(--color-muted); white-space: nowrap; }
+
+    .timeline { list-style: none; padding: 0; margin: 0; position: relative; }
+    .timeline::before {
+      content: "";
+      position: absolute;
+      left: 6px;
+      top: 6px;
+      bottom: 6px;
+      width: 2px;
+      background: var(--color-line);
+    }
+    .timeline li { position: relative; padding: 0 0 16px 24px; font-size: 13.5px; }
+    .timeline li::before {
+      content: "";
+      position: absolute;
+      left: 1px;
+      top: 6px;
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background: #fff;
+      border: 2px solid var(--color-brand);
+    }
+    .timeline strong { display: block; color: var(--color-ink); font-size: 13.5px; }
+    .timeline span { color: var(--color-muted); font-size: 12px; }
+
+    /* 页尾 */
+    .site-footer {
+      background: #1e2a27;
+      color: #b9c8c3;
+      margin-top: 30px;
+      padding: 40px 0 26px;
+      font-size: 13.5px;
+    }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.6fr 1fr 1fr 1fr;
+      gap: 30px;
+      margin-bottom: 28px;
+    }
+    .footer-brand { display: flex; align-items: center; gap: 10px; font-size: 17px; font-weight: 800; color: #fff; margin-bottom: 12px; }
+    .footer-brand .brand-mark { background: #0f6b5c; }
+    .site-footer p { color: #8fa39d; font-size: 13px; line-height: 1.7; }
+    .footer-col h4 { font-size: 14px; color: #e6efec; margin-bottom: 10px; font-weight: 700; }
+    .footer-col ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 7px; }
+    .footer-col a { color: #9fb3ad; font-size: 13px; }
+    .footer-col a:hover { color: #ffd9a8; }
+    .footer-bottom {
+      border-top: 1px solid rgba(255,255,255,0.1);
+      padding-top: 18px;
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+      font-size: 12.5px;
+      color: #7f938d;
+    }
+
+    /* 搜索 */
+    .search-box { display: flex; gap: 8px; margin-bottom: 12px; }
+    .search-box input {
+      flex: 1;
+      border: 1px solid var(--color-line);
+      border-radius: 999px;
+      padding: 8px 14px;
+      font-size: 13.5px;
+      font-family: inherit;
+      background: #fff;
+      color: var(--color-ink);
+      outline: none;
+    }
+    .search-box input:focus { border-color: var(--color-brand); }
+    .search-box button { padding: 8px 14px; font-size: 13px; }
+    .search-result-info { font-size: 12.5px; color: var(--color-muted); margin-bottom: 10px; }
+    .no-result { font-size: 13px; color: var(--color-accent); display: none; padding: 8px 0; }
+
+    /* 锚点偏移 */
+    section[id], div[id] { scroll-margin-top: calc(var(--announce-h) + var(--header-h) + 16px); }
+
+    /* ============ 响应式 ============ */
+    @media (max-width: 1100px) {
+      .layout-3col { grid-template-columns: 160px minmax(0, 1fr); }
+      .sidebar-right { display: none; }
+    }
+
+    @media (max-width: 1024px) {
+      .hero-grid { grid-template-columns: 1fr; }
+      .hero-visual { display: none; }
+      .card-grid { grid-template-columns: 1fr 1fr; }
+      .cat-grid { grid-template-columns: repeat(2, 1fr); }
+      .layout-3col { grid-template-columns: 1fr; gap: 20px; }
+      .sidebar-left {
+        position: static;
+        background: var(--color-panel);
+        border: 1px solid var(--color-line);
+        border-radius: var(--radius-md);
+        padding: 14px 18px;
+        margin-bottom: 4px;
+      }
+      .channel-nav { display: flex; flex-wrap: wrap; gap: 4px 16px; }
+      .channel-nav li { border-top: none !important; }
+      .channel-nav a { padding: 4px 0; }
+      .main-nav { display: none; }
+    }
+
+    @media (max-width: 740px) {
+      :root { --header-h: 58px; --announce-h: 34px; }
+      .container { width: min(100% - 28px, var(--container)); }
+      .header-inner { width: min(100% - 28px, var(--container)); gap: 12px; }
+      .brand { font-size: 16px; }
+      .header-cta .btn-outline { display: none; }
+      .hero { padding: 26px 20px; }
+      .hero-stats { gap: 18px; }
+      .card-grid { grid-template-columns: 1fr; }
+      .cat-grid { grid-template-columns: 1fr 1fr; }
+      .panel { padding: 18px 16px; }
+      .footer-grid { grid-template-columns: 1fr 1fr; }
+      .news-thumb { width: 74px; height: 54px; }
+      .announce-bar { font-size: 12px; }
+    }
+
+    @media (max-width: 400px) {
+      .footer-grid { grid-template-columns: 1fr; }
+      .update-list li { flex-direction: column; gap: 2px; }
+    }
+  </style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+  <!-- 吸顶公告 + 页头 -->
+  <div class="top-fixed">
+    <div class="announce-bar">
+      <span>本周新增 <strong>12</strong> 条疏通案例 · 11 月 25 日更新「厨房重油堵塞处理」</span>
+    </div>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="/#top" aria-label="帮姐姐疏通下水管 首页">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M5 8h9a3 3 0 0 1 3 3v1" stroke="#ffd9a8" stroke-width="2" stroke-linecap="round"/>
+              <path d="M5 8v7a3 3 0 0 0 3 3h2" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+              <circle cx="17.5" cy="12.5" r="2.2" stroke="#ffd9a8" stroke-width="2"/>
+              <path d="M9 3.5v2.5" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </span>
+          <span>帮姐姐疏通下水管</span>
+        </a>
+
+        <nav class="main-nav" aria-label="主题导航">
+          <a href="/#overview">领域概览</a>
+          <a href="/#featured">精选案例</a>
+          <a href="/#latest">最新更新</a>
+          <a href="/#categories">分类入口</a>
+          <a href="/#deep">深度解析</a>
+          <a href="/#guide">体验指南</a>
+          <a href="/#faq">常见问题</a>
+          <a href="/#comments">用户评论</a>
+        </nav>
+
+        <div class="header-cta">
+          <a class="btn btn-outline" href="/#latest">查看今日更新</a>
+          <a class="btn btn-primary" href="/#featured">开始探索</a>
+        </div>
+      </div>
+    </header>
+  </div>
+
+  <main class="container" id="top">
+
+    <!-- 首屏 -->
+    <section class="hero" aria-labelledby="main-title">
+      <div class="hero-grid">
+        <div>
+          <h1 id="main-title">帮姐姐疏通下水管</h1>
+          <p class="hero-lead">从厨房油垢到卫生间地漏，整理真实可操作的管道疏通方法、工具选择与养护节奏，帮你在动手前先看懂问题出在哪一段。</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="/#featured">查看精选疏通案例</a>
+            <a class="btn btn-outline" href="/#guide">阅读体验指南</a>
+          </div>
+          <div class="hero-stats">
+            <div class="hero-stat"><strong>86</strong><span>条疏通案例归档</span></div>
+            <div class="hero-stat"><strong>4.8</strong><span>社区平均参考评分</span></div>
+            <div class="hero-stat"><strong>12</strong><span>本周新增条目</span></div>
+          </div>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <svg viewBox="0 0 300 240" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="管道疏通示意图">
+            <defs>
+              <linearGradient id="pipeGrad" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#2f8f7e"/>
+                <stop offset="1" stop-color="#0b4f44"/>
+              </linearGradient>
+            </defs>
+            <rect x="20" y="30" width="260" height="180" rx="18" fill="rgba(255,255,255,0.06)"/>
+            <path d="M60 60 v70 a20 20 0 0 0 20 20 h60" stroke="url(#pipeGrad)" stroke-width="18" fill="none" stroke-linecap="round"/>
+            <path d="M60 60 v70 a20 20 0 0 0 20 20 h60" stroke="#7ed0c0" stroke-width="4" fill="none" stroke-linecap="round" opacity="0.5"/>
+            <circle cx="150" cy="150" r="16" fill="#e07a3f"/>
+            <path d="M150 132 v-16 M150 168 v16 M132 150 h-16 M168 150 h16" stroke="#ffd9a8" stroke-width="4" stroke-linecap="round"/>
+            <path d="M210 90 c18 8 26 26 20 44" stroke="#ffd9a8" stroke-width="5" fill="none" stroke-linecap="round"/>
+            <circle cx="228" cy="142" r="8" fill="#ffd9a8"/>
+            <text x="70" y="120" font-size="13" fill="#cfe6e0" font-family="sans-serif" opacity="0.85">厨房弯管</text>
+            <text x="180" y="196" font-size="13" fill="#cfe6e0" font-family="sans-serif" opacity="0.85">地漏汇流</text>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- 三栏布局 -->
+    <div class="layout-3col">
+
+      <!-- 左侧频道索引 -->
+      <aside class="sidebar-left" aria-label="频道索引">
+        <div class="side-title">频道索引</div>
+        <ul class="channel-nav">
+          <li><a href="/#overview">领域概览 <span class="count">05</span></a></li>
+          <li><a href="/#featured">精选案例 <span class="count">08</span></a></li>
+          <li><a href="/#latest">最新更新 <span class="count">10</span></a></li>
+          <li><a href="/#categories">分类入口 <span class="count">08</span></a></li>
+          <li><a href="/#deep">深度解析 <span class="count">07</span></a></li>
+          <li><a href="/#guide">体验指南 <span class="count">05</span></a></li>
+          <li><a href="/#faq">常见问题 <span class="count">06</span></a></li>
+          <li><a href="/#comments">用户评论 <span class="count">14</span></a></li>
+          <li><a href="/#news">相关资讯 <span class="count">06</span></a></li>
+          <li><a href="/#related">相关推荐 <span class="count">07</span></a></li>
+          <li><a href="/#rank">热门榜单 <span class="count">10</span></a></li>
+          <li><a href="/#timeline">条目时间线 <span class="count">06</span></a></li>
+        </ul>
+      </aside>
+
+      <!-- 主内容 -->
+      <div class="main-col">
+
+        <!-- 1. 领域概览 -->
+        <section class="panel" id="overview" aria-labelledby="overview-title">
+          <div class="section-head">
+            <h2 id="overview-title">主题领域概览</h2>
+            <span class="more">持续收录 · 2026-11-25</span>
+          </div>
+          <div class="overview-text">
+            <p>帮姐姐疏通下水管围绕家庭排水管道的日常堵塞问题展开，覆盖<strong>厨房水槽、卫生间地漏、洗手盆存水弯、马桶排污口、阳台洗衣机排水</strong>五个主要位置。每个位置对应的堵塞成因差异明显：厨房多为油脂冷凝与食物残渣，卫生间常见毛发缠绕与皂垢沉积，马桶则多与异物误冲和纸量过多有关。</p>
+            <p>当前值得关注的具体方向包括：<strong>免拆解疏通</strong>（皮搋子、疏通弹簧、气压式疏通器）、<strong>化学疏通剂</strong>（碱性与酶制剂的选择与风险）、<strong>弯管拆卸清洗</strong>（存水弯与波纹管的实操步骤），以及<strong>预防性养护</strong>（滤网安装、月度热水冲洗、地漏毛发拦截）。这些方向在难度、成本和适用场景上区别明显，动手前先判断堵塞位置和严重程度，能避免大多数无效尝试。</p>
+            <p>适合租房族、刚搬入新居的家庭、物业维修新手，以及想减少上门疏通费用的住户参考。内容按具体条目组织，每条案例都标注了位置、工具、耗时与最终效果。</p>
+          </div>
+        </section>
+
+        <!-- 2. 精选内容推荐 -->
+        <section class="panel" id="featured" aria-labelledby="featured-title">
+          <div class="section-head">
+            <h2 id="featured-title">精选疏通案例</h2>
+            <span class="more">共 8 条 · 按社区评分排序</span>
+          </div>
+          <div class="card-grid">
+
+            <article class="card">
+              <img class="card-img" src="https://picsum.photos/seed/tong-shuicao01/400/300" width="400" height="300" loading="lazy" alt="厨房水槽油脂堵塞疏通案例封面">
+              <div class="card-body">
+                <h3 class="card-title">厨房水槽油脂冷凝疏通</h3>
+                <div style="display:flex;gap:6px;flex-wrap:wrap;">
+                  <span class="tag">厨房</span><span class="tag tag-accent">碱性疏通剂</span><span class="tag">热水冲洗</span>
+                </div>
+                <p class="card-desc">水槽排水变慢、水面起泡不下，多为弯管处油脂冷凝。先用热水加洗洁精浸泡 20 分钟，再配合皮搋子压放三次，多数轻度堵塞可自行恢复。</p>
+                <div class="card-meta"><span>评分 4.9</span><span class="dot"></span><span>耗时约 25 分钟</span><span class="dot"></span><span>2026-11-22</span></div>
+              </div>
+            </article>
+
+            <article class="card">
+              <img class="card-img" src="https://picsum.photos/seed/tong-dilou02/400/300" width="400" height="300" loading="lazy" alt="卫生间地漏毛发缠绕处理案例封面">
+              <div class="card-body">
+                <h3 class="card-title">卫生间地漏毛发缠绕清理</h3>
+                <div style="display:flex;gap:6px;flex-wrap:wrap;">
+                  <span class="tag">卫生间</span><span class="tag tag-accent">毛发拦截</span><span class="tag">疏通钩</span>
+                </div>
+                <p class="card-desc">地漏盖板取下后用疏通钩勾出缠绕毛发，再以热水冲淋管壁。每周清理一次地漏滤网，可显著降低深层堵塞概率，适合长发住户。</p>
+                <div class="card-meta"><span>评分 4.8</span><span class="dot"></span><span>耗时约 15 分钟</span><span class="dot"></span><span>2026-11-20</span></div>
+              </div>
+            </article>
+
+            <article class="card">
+              <img class="card-img" src="https://picsum.photos/seed/tong-maba03/400/300" width="400" height="300" loading="lazy" alt="马桶轻微堵塞气压疏通案例封面">
+              <div class="card-body">
+                <h3 class="card-title">马桶轻微堵塞气压疏通</h3>
+                <div style="display:flex;gap:6px;flex-wrap:wrap;">
+                  <span class="tag">马桶</span><span class="tag tag-accent">气压疏通器</span><span class="tag">皮搋子</span>
+                </div>
+                <p class="card-desc">水位未溢出时优先用气压疏通器对准排污口快速下压，形成瞬时压力差。切忌在堵塞未解除时反复冲水，容易造成溢水。</p>
+                <div class="card-meta"><span>评分 4.7</span><span class="dot"></span><span>耗时约 10 分钟</span><span class="dot"></span><span>2026-11-18</span></div>
+              </div>
+            </article>
+
+            <article class="card">
+              <img class="card-img" src="https://picsum.photos/seed/tong-cunshui04/400/300" width="400" height="300" loading="lazy" alt="洗手盆存水弯拆卸清洗案例封面">
+              <div class="card-body">
+                <h3 class="card-title">洗手盆存水弯拆卸清洗</h3>
+                <div style="display:flex;gap:6px;flex-wrap:wrap;">
+                  <span class="tag">洗手盆</span><span class="tag tag-accent">存水弯</span><span class="tag">拆装</span>
+                </div>
+                <p class="card-desc">下方放盆接水，逆时针旋开存水弯两端活接，取出沉积物后刷洗内壁再装回。适合皂垢与牙膏残留形成的黏性堵塞。</p>
+                <div class="card-meta"><span>评分 4.9</span><span class="dot"></span><span>耗时约 30 分钟</span><span class="dot"></span><span>2026-11-16</span></div>
+              </div>
+            </article>
+
+            <article class="card">
+              <img class="card-img" src="https://picsum.photos/seed/tong-xiyiji05/400/300" width="400" height="300" loading="lazy" alt="阳台洗衣机排水堵塞处理案例封面">
+              <div class="card-body">
+                <h3 class="card-title">阳台洗衣机排水返水处理</h3>
+                <div style="display:flex;gap:6px;flex-wrap:wrap;">
+                  <span class="tag">阳台</span><span class="tag tag-accent">排水返水</span><span class="tag">地漏适配</span>
+                </div>
+                <p class="card-desc">洗衣机瞬时排水量大，普通地漏易返水。更换带防返水芯的地漏接头，并定期清理绒毛过滤网，能减少泡沫外溢与异味。</p>
+                <div class="card-meta"><span>评分 4.6</span><span class="dot"></span><span>耗时约 40 分钟</span><span class="dot"></span><span>2026-11-14</span></div>
+              </div>
+            </article>
+
+            <article class="card">
+              <img class="card-img" src="https://picsum.photos/seed/tong-tanshe06/400/300" width="400" height="300" loading="lazy" alt="疏通弹簧对付深层堵塞案例封面">
+              <div class="card-body">
+                <h3 class="card-title">手摇疏通弹簧深层推进</h3>
+                <div style="display:flex;gap:6px;flex-wrap:wrap;">
+                  <span class="tag">通用</span><span class="tag tag-accent">疏通弹簧</span><span class="tag">深层堵塞</span>
+                </div>
+                <p class="card-desc">化学剂无效时，手摇弹簧可沿管壁推进至弯头处，勾出或搅散堵塞物。操作时边转边进，遇阻不可硬顶，避免损伤波纹管。</p>
+                <div class="card-meta"><span>评分 4.8</span><span class="dot"></span><span>耗时约 35 分钟</span><span class="dot"></span><span>2026-11-11</span></div>
+              </div>
+            </article>
+
+            <article class="card">
+              <img class="card-img" src="https://picsum.photos/seed/tong-meizhi07/400/300" width="400" height="300" loading="lazy" alt="酶制剂疏通剂日常养护案例封面">
+              <div class="card-body">
+                <h3 class="card-title">酶制剂疏通剂日常养护</h3>
+                <div style="display:flex;gap:6px;flex-wrap:wrap;">
+                  <span class="tag">养护</span><span class="tag tag-accent">酶制剂</span><span class="tag">低刺激</span>
+                </div>
+                <p class="card-desc">酶制剂通过分解有机物起效，适合管道日常维护，对老旧管材相对温和。需静置数小时，急性堵塞时不如碱性剂见效快。</p>
+                <div class="card-meta"><span>评分 4.5</span><span class="dot"></span><span>耗时约 4 小时静置</span><span class="dot"></span><span>2026-11-09</span></div>
+              </div>
+            </article>
+
+            <article class="card">
+              <img class="card-img" src="https://picsum.photos/seed/tong-laoguan08/400/300" width="400" height="300" loading="lazy" alt="老小区铸铁管养护注意事项封面">
+              <div class="card-body">
+                <h3 class="card-title">老小区铸铁管养护注意</h3>
+                <div style="display:flex;gap:6px;flex-wrap:wrap;">
+                  <span class="tag">老房</span><span class="tag tag-accent">铸铁管</span><span class="tag">谨慎操作</span>
+                </div>
+                <p class="card-desc">铸铁管内壁易结垢，强力疏通弹簧可能刮落锈层造成二次堵塞。建议优先物理掏取，腐蚀严重时联系物业检查立管。</p>
+                <div class="card-meta"><span>评分 4.7</span><span class="dot"></span><span>耗时视情况而定</span><span class="dot"></span><span>2026-11-06</span></div>
+              </div>
+            </article>
+
+          </div>
+        </section>
+
+        <!-- 3. 最新更新 -->
+        <section class="panel" id="latest" aria-labelledby="latest-title">
+          <div class="section-head">
+            <h2 id="latest-title">最新更新 / 动态</h2>
+            <span class="more">2026-11-25 实时</span>
+          </div>
+          <ul class="update-list">
+            <li><span class="update-time">今天 09:30</span><div><span class="update-name">厨房重油堵塞处理</span><div class="update-desc">新增碱水浸泡 + 热水冲洗的操作顺序说明。</div></div></li>
+            <li><span class="update-time">今天 08:10</span><div><span class="update-name">地漏防臭芯选购</span><div class="update-desc">补充硅胶芯与磁吸芯的密封性对比。</div></div></li>
+            <li><span class="update-time">昨天 21:10</span><div><span class="update-name">马桶法兰圈更换</span><div class="update-desc">第 3 段新增漏水判断的现场照片说明。</div></div></li>
+            <li><span class="update-time">11 月 23 日</span><div><span class="update-name">疏通弹簧规格表</span><div class="update-desc">整理 6mm 至 12mm 弹簧的适用管径。</div></div></li>
+            <li><span class="update-time">11 月 22 日</span><div><span class="update-name">洗衣机返水案例</span><div class="update-desc">新增阳台地漏改造前后对比。</div></div></li>
+            <li><span class="update-time">11 月 21 日</span><div><span class="update-name">下水管异味排查</span><div class="update-desc">补充存水弯干涸与密封圈老化的区分方法。</div></div></li>
+            <li><span class="update-time">11 月 19 日</span><div><span class="update-name">老房铸铁管专题</span><div class="update-desc">新增腐蚀判定与物业沟通要点。</div></div></li>
+            <li><span class="update-time">11 月 17 日</span><div><span class="update-name">疏通剂安全提醒</span><div class="update-desc">强调碱性剂不可与酸性清洁剂混用。</div></div></li>
+            <li><span class="update-time">11 月 15 日</span><div><span class="update-name">洗手盆皂垢清理</span><div class="update-desc">补充拆存水弯的工具清单。</div></div></li>
+            <li><span class="update-time">11 月 12 日</span><div><span class="update-name">月度养护清单</span><div class="update-desc">新增滤网与热水冲洗的周期建议。</div></div></li>
+          </ul>
+        </section>
+
+        <!-- 4. 分类入口 -->
+        <section class="panel" id="categories" aria-labelledby="categories-title">
+          <div class="section-head">
+            <h2 id="categories-title">分类入口</h2>
+            <span class="more">按位置与手法划分</span>
+          </div>
+          <div class="cat-grid">
+            <a class="cat-item" href="/#featured"><strong>厨房堵塞</strong><span>油垢 · 残渣</span></a>
+            <a class="cat-item" href="/#featured"><strong>卫生间地漏</strong><span>毛发 · 皂垢</span></a>
+            <a class="cat-item" href="/#featured"><strong>马桶疏通</strong><span>异物 · 纸量</span></a>
+            <a class="cat-item" href="/#featured"><strong>存水弯清洗</strong><span>拆装 · 刷洗</span></a>
+            <a class="cat-item" href="/#deep"><strong>疏通工具</strong><span>弹簧 · 气压</span></a>
+            <a class="cat-item" href="/#deep"><strong>疏通剂选择</strong><span>碱性 · 酶制剂</span></a>
+            <a class="cat-item" href="/#guide"><strong>管道养护</strong><span>滤网 · 周期</span></a>
+            <a class="cat-item" href="/#guide"><strong>老房改造</strong><span>铸铁 · 波纹管</span></a>
+          </div>
+        </section>
+
+        <!-- 5. 深度解析 -->
+        <section class="panel" id="deep" aria-labelledby="deep-title">
+          <div class="section-head">
+            <h2 id="deep-title">深度解析正文</h2>
+            <span class="more">约 780 字 · 阅读 4 分钟</span>
+          </div>
+          <div class="deep">
+            <p>家庭下水管堵塞看似一类问题，实际按位置和成因可以拆成几条完全不同的处理路径。把“帮姐姐疏通下水管”这件事做对，关键不是记住某个万能工具，而是先判断堵在哪一段、堵的是什么，再决定用物理方法还是化学方法。</p>
+
+            <h3>厨房水槽：油脂是主要对手</h3>
+            <p>厨房下水管最常见的堵塞物是动物油脂与植物油的冷凝层，它会附着在弯管内壁并逐渐收窄过水断面。初期表现是排水变慢、水面有细小气泡，此时用 60℃ 以上热水配合洗洁精缓慢冲淋，往往就能溶解表层油脂。若已经完全不排水，说明弯管处形成了较厚的油垢塞，需要拆下存水弯或用疏通弹簧探入搅散。</p>
+            <p>需要提醒的是，碱性疏通剂对油脂有效，但倒入后不可再叠加酸性清洁剂，两者混合会产生剧烈反应和刺激性气体。老旧波纹管和铝制接口对强碱耐受性差，使用前应确认管材。</p>
+
+            <h3>卫生间地漏：毛发与皂垢的叠加堵塞</h3>
+            <p>地漏堵塞多数由毛发缠绕皂垢形成，位置通常就在盖板下方十厘米以内。这类堵塞物理掏取效率最高，用带倒钩的疏通钩或弯折铁丝即可取出。若毛发已经滑入更深处，再考虑疏通弹簧。地漏返臭与堵塞常同时出现，多是因为水封干涸或防臭芯老化，清理后应检查密封件。</p>
+
+            <h3>马桶与立管：区分可自行处理与需报修</h3>
+            <p>马桶堵塞要先看水位。水位在正常范围且缓慢下降，多为纸量过多或轻度异物，用皮搋子或气压疏通器处理即可。若水位持续上涨接近溢出，应立即停止冲水，这通常意味着排污口或立管存在实质性阻塞，自行强通可能造成溢水。老小区铸铁立管结垢严重时，疏通弹簧刮落的锈层可能在下游再次堆积，这类情况更适合联系物业做立管检查。</p>
+
+            <h3>三种常见手法的适用边界</h3>
+            <table class="compare-table">
+              <thead>
+                <tr><th>手法</th><th>适合场景</th><th>注意事项</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>皮搋子 / 气压疏通器</td><td>马桶、水槽轻度堵塞</td><td>需保证水面没过橡胶碗形成密封</td></tr>
+                <tr><td>手摇疏通弹簧</td><td>弯管下游、毛发与软性堵塞</td><td>遇硬阻不可硬顶，避免刮伤管壁</td></tr>
+                <tr><td>化学疏通剂</td><td>油脂、皂垢等有机物堵塞</td><td>不可混用酸碱，静置时间按说明执行</td></tr>
+              </tbody>
+            </table>
+
+            <h3>判断是否该停手的信号</h3>
+            <ul>
+              <li>同一位置一个月内反复堵塞两次以上，往往意味着管内结垢或坡度问题，需要影像检查。</li>
+              <li>多个排水点同时返水，问题大概率在公共立管而非单个存水弯。</li>
+              <li>疏通后出现渗水、接口松动或墙面返潮，应立即停用并检查密封。</li>
+            </ul>
+            <p>把这些判断点记牢，大多数家庭堵塞都能在半小时内解决，也更容易判断什么时候该找人上门。</p>
+          </div>
+        </section>
+
+        <!-- 6. 体验指南 -->
+        <section class="panel" id="guide" aria-labelledby="guide-title">
+          <div class="section-head">
+            <h2 id="guide-title">体验指南 / 消费路径</h2>
+            <span class="more">动手前的顺序建议</span>
+          </div>
+          <ol class="guide-steps">
+            <li><strong>先定位堵塞点。</strong>观察是单个排水点慢还是多个同时返水。单点问题集中在存水弯，多点返水要怀疑立管。</li>
+            <li><strong>再判断堵塞物性质。</strong>厨房看是否有油脂冷凝，卫生间看是否有毛发，马桶看是否有异物误冲。性质决定工具。</li>
+            <li><strong>从温和手段开始。</strong>热水冲洗、皮搋子、物理掏取的成本最低，也最不容易损伤管材，应优先尝试。</li>
+            <li><strong>化学剂作为次选。</strong>确认管材耐受、且不与其它清洁剂混用的前提下，再考虑碱性或酶制剂。</li>
+            <li><strong>记录反复次数。</strong>同一位置反复堵塞，比单次严重堵塞更值得重视，应安排一次彻底的弯管清洗或立管检查。</li>
+            <li><strong>把养护排进日历。</strong>地漏滤网每周清理、厨房热水冲洗每月一次，比堵塞后再处理省力得多。</li>
+          </ol>
+        </section>
+
+        <!-- 7. FAQ -->
+        <section class="panel" id="faq" aria-labelledby="faq-title">
+          <div class="section-head">
+            <h2 id="faq-title">常见问题</h2>
+            <span class="more">6 个高频疑问</span>
+          </div>
+
+          <details class="faq">
+            <summary>厨房下水管一般多久需要清洗一次？</summary>
+            <div class="faq-answer">没有堵塞迹象的厨房管道，建议每月用 60℃ 以上热水配合少量洗洁精冲淋一次；经常爆炒的家庭可缩短到每两周一次。出现排水变慢时应立即处理，不要等到完全不排水。</div>
+          </details>
+
+          <details class="faq">
+            <summary>皮搋子和气压疏通器有什么区别，哪个更好用？</summary>
+            <div class="faq-answer">皮搋子靠橡胶碗压缩形成往复压力，适合水槽和马桶的轻度堵塞；气压疏通器是一次性释放高压气体，冲击力更集中，但对密封要求更高。马桶轻度堵塞两者都可，水槽弯管处皮搋子更稳妥。</div>
+          </details>
+
+          <details class="faq">
+            <summary>碱性疏通剂和酶制剂疏通剂怎么选？</summary>
+            <div class="faq-answer">急性油脂堵塞选碱性疏通剂，见效快但刺激性强，需注意管材耐受和通风；日常养护选酶制剂，作用温和但需要数小时静置。两者不可混用，也不建议在同一次疏通中先后使用。</div>
+          </details>
+
+          <details class="faq">
+            <summary>第一次遇到下水管堵塞，从哪个步骤开始比较好？</summary>
+            <div class="faq-answer">先取下地漏盖板或水槽滤网，用手电观察可见范围内是否有毛发、食物残渣等明显堵塞物，能直接取出就先取出；看不到明显堵塞物再考虑热水冲洗和皮搋子，最后才用化学剂或疏通弹簧。</div>
+          </details>
+
+          <details class="faq">
+            <summary>老小区的铸铁下水管能用疏通弹簧吗？</summary>
+            <div class="faq-answer">可以使用但要格外谨慎。铸铁管内壁结垢和锈层较厚，弹簧硬推可能刮落大块锈垢造成下游二次堵塞，甚至损伤已腐蚀的管壁。建议先用较小直径的弹簧低速试探，阻力明显时停止并联系物业。</div>
+          </details>
+
+          <details class="faq">
+            <summary>地漏返臭和堵塞是同一回事吗？</summary>
+            <div class="faq-answer">不完全相同。堵塞是过水不畅，返臭多与水封干涸、防臭芯老化或密封圈失效有关。清理堵塞后如果仍有异味，应检查存水弯是否有水、防臭芯是否变形，必要时更换整只地漏芯。</div>
+          </details>
+        </section>
+
+        <!-- 8. 用户评论 -->
+        <section class="panel" id="comments" aria-labelledby="comments-title">
+          <div class="section-head">
+            <h2 id="comments-title">用户评论</h2>
+            <span class="more">14 条 · 来自社区</span>
+          </div>
+          <ul class="comment-list">
+            <li class="comment"><span class="avatar">林</span><div class="comment-body"><div class="comment-head"><span class="comment-name">林间小路</span><span class="comment-date">2026-11-25</span></div><div class="comment-text">厨房水槽按热水加洗洁精的方法试了，20 分钟后排水明显快了，比直接倒疏通剂温和。</div></div></li>
+            <li class="comment"><span class="avatar">赵</span><div class="comment-body"><div class="comment-head"><span class="comment-name">赵小满</span><span class="comment-date">2026-11-24</span></div><div class="comment-text">地漏毛发拦截网真的有用，每周清一次，半年没再堵过。</div></div></li>
+            <li class="comment"><span class="avatar">陈</span><div class="comment-body"><div class="comment-head"><span class="comment-name">陈默</span><span class="comment-date">2026-11-23</span></div><div class="comment-text">气压疏通器第一次用的时候没密封好，水溅了一身，后来把橡胶头按紧就正常了。</div></div></li>
+            <li class="comment"><span class="avatar">吴</span><div class="comment-body"><div class="comment-head"><span class="comment-name">吴桐</span><span class="comment-date">2026-11-22</span></div><div class="comment-text">老房子铸铁管那段提醒很及时，我上次用弹簧顶得太猛，结果下游又堵了，最后请物业才弄好。</div></div></li>
+            <li class="comment"><span class="avatar">周</span><div class="comment-body"><div class="comment-head"><span class="comment-name">周舟</span><span class="comment-date">2026-11-21</span></div><div class="comment-text">酶制剂静置四小时确实慢，但异味改善明显，适合不着急的时候用。</div></div></li>
+            <li class="comment"><span class="avatar">黄</span><div class="comment-body"><div class="comment-head"><span class="comment-name">黄一诺</span><span class="comment-date">2026-11-20</span></div><div class="comment-text">存水弯拆下来那一下没接住，洒了一地水，建议提前把盆放正。</div></div></li>
+            <li class="comment"><span class="avatar">孙</span><div class="comment-body"><div class="comment-head"><span class="comment-name">孙可</span><span class="comment-date">2026-11-19</span></div><div class="comment-text">洗衣机地漏返水换了防返水芯后好多了，不过绒毛过滤网还是得每月清。</div></div></li>
+            <li class="comment"><span class="avatar">郑</span><div class="comment-body"><div class="comment-head"><span class="comment-name">郑鱼</span><span class="comment-date">2026-11-18</span></div><div class="comment-text">马桶那篇说不要反复冲水，我深有体会，之前差点溢出来。</div></div></li>
+            <li class="comment"><span class="avatar">钱</span><div class="comment-body"><div class="comment-head"><span class="comment-name">钱多多</span><span class="comment-date">2026-11-17</span></div><div class="comment-text">洗手盆皂垢拆存水弯刷干净确实有效，就是旋开活接的时候有点紧。</div></div></li>
+            <li class="comment"><span class="avatar">冯</span><div class="comment-body"><div class="comment-head"><span class="comment-name">冯时</span><span class="comment-date">2026-11-16</span></div><div class="comment-text">中性评价：内容挺细，不过有些步骤需要工具，家里没备的话还是得先买。</div></div></li>
+            <li class="comment"><span class="avatar">许</span><div class="comment-body"><div class="comment-head"><span class="comment-name">许一</span><span class="comment-date">2026-11-15</span></div><div class="comment-text">按指南先从物理掏取开始，果然没用到疏通剂就通了，省钱。</div></div></li>
+            <li class="comment"><span class="avatar">何</span><div class="comment-body"><div class="comment-head"><span class="comment-name">何叶</span><span class="comment-date">2026-11-13</span></div><div class="comment-text">想问下立管问题是不是只能找物业，自己完全没办法？</div></div></li>
+            <li class="comment"><span class="avatar">丁</span><div class="comment-body"><div class="comment-head"><span class="comment-name">丁一</span><span class="comment-date">2026-11-11</span></div><div class="comment-text">疏通弹簧买小了，弯头过不去，大家买之前记得看管径。</div></div></li>
+            <li class="comment"><span class="avatar">高</span><div class="comment-body"><div class="comment-head"><span class="comment-name">高远</span><span class="comment-date">2026-11-09</span></div><div class="comment-text">月度养护清单打印贴厨房了，比堵了再折腾强。</div></div></li>
+          </ul>
+        </section>
+
+        <!-- 9. 相关资讯 -->
+        <section class="panel" id="news" aria-labelledby="news-title">
+          <div class="section-head">
+            <h2 id="news-title">相关资讯</h2>
+            <span class="more">6 条 · 近期动态</span>
+          </div>
+          <ul class="news-list">
+            <li class="news-item">
+              <img class="news-thumb" src="https://picsum.photos/seed/tong-news01/600/400" width="600" height="400" loading="lazy" alt="厨房重油疏通专题新增条目配图">
+              <div class="news-body">
+                <h4><a href="/#latest">厨房重油堵塞处理专题新增 3 条操作记录</a></h4>
+                <p>涵盖碱水浸泡时长、热水温度与洗洁精配比的具体差异。</p>
+                <span class="news-date">2026-11-25</span>
+              </div>
+            </li>
+            <li class="news-item">
+              <img class="news-thumb" src="https://picsum.photos/seed/tong-news02/600/400" width="600" height="400" loading="lazy" alt="地漏防臭芯对比测试配图">
+              <div class="news-body">
+                <h4><a href="/#deep">地漏防臭芯密封性对比：硅胶芯与磁吸芯实测</a></h4>
+                <p>连续 7 天记录两种芯体的返臭与排水速度表现。</p>
+                <span class="news-date">2026-11-23</span>
+              </div>
+            </li>
+            <li class="news-item">
+              <img class="news-thumb" src="https://picsum.photos/seed/tong-news03/600/400" width="600" height="400" loading="lazy" alt="疏通弹簧规格整理配图">
+              <div class="news-body">
+                <h4><a href="/#featured">疏通弹簧规格表更新：6mm 至 12mm 适用管径</a></h4>
+                <p>补充了波纹管与 PVC 硬管在推进深度上的建议值。</p>
+                <span class="news-date">2026-11-21</span>
+              </div>
+            </li>
+            <li class="news-item">
+              <img class="news-thumb" src="https://picsum.photos/seed/tong-news04/600/400" width="600" height="400" loading="lazy" alt="洗衣机返水改造案例配图">
+              <div class="news-body">
+                <h4><a href="/#guide">阳台洗衣机返水改造案例：防返水芯 + 绒毛过滤</a></h4>
+                <p>记录改造前后排水速度与泡沫外溢情况的变化。</p>
+                <span class="news-date">2026-11-18</span>
+              </div>
+            </li>
+            <li class="news-item">
+              <img class="news-thumb" src="https://picsum.photos/seed/tong-news05/600/400" width="600" height="400" loading="lazy" alt="疏通剂安全使用提醒配图">
+              <div class="news-body">
+                <h4><a href="/#faq">疏通剂安全提醒：碱性剂不可与酸性清洁剂混用</a></h4>
+                <p>社区近期出现多起因混用导致刺激性气体的情况。</p>
+                <span class="news-date">2026-11-15</span>
+              </div>
+            </li>
+            <li class="news-item">
+              <img class="news-thumb" src="https://picsum.photos/seed/tong-news06/600/400" width="600" height="400" loading="lazy" alt="老房铸铁管专题配图">
+              <div class="news-body">
+                <h4><a href="/#deep">老房铸铁管专题新增腐蚀判定与物业沟通要点</a></h4>
+                <p>梳理了哪些情况应停止自行疏通、转为报修处理。</p>
+                <span class="news-date">2026-11-12</span>
+              </div>
+            </li>
+          </ul>
+        </section>
+
+        <!-- 10. 相关推荐 -->
+        <section class="panel" id="related" aria-labelledby="related-title">
+          <div class="section-head">
+            <h2 id="related-title">相关推荐</h2>
+            <span class="more">延伸方向</span>
+          </div>
+          <div class="tag-cloud">
+            <a href="/#deep">存水弯水封原理</a>
+            <a href="/#featured">波纹管更换步骤</a>
+            <a href="/#guide">地漏滤网选型</a>
+            <a href="/#faq">疏通剂气味防护</a>
+            <a href="/#deep">立管坡度判断</a>
+            <a href="/#featured">马桶法兰密封圈</a>
+            <a href="/#guide">月度养护清单</a>
+          </div>
+        </section>
+
+        <!-- 11. 热门榜单 -->
+        <section class="panel" id="rank" aria-labelledby="rank-title">
+          <div class="section-head">
+            <h2 id="rank-title">本周热门榜单</h2>
+            <span class="more">按社区浏览与收藏</span>
+          </div>
+          <ol class="rank-list">
+            <li><span class="rank-no">1</span><a href="/#featured">厨房水槽油脂冷凝疏通</a><span class="rank-heat">4.9 · 1.2k</span></li>
+            <li><span class="rank-no">2</span><a href="/#featured">卫生间地漏毛发缠绕清理</a><span class="rank-heat">4.8 · 1.0k</span></li>
+            <li><span class="rank-no">3</span><a href="/#featured">洗手盆存水弯拆卸清洗</a><span class="rank-heat">4.9 · 960</span></li>
+            <li><span class="rank-no">4</span><a href="/#featured">马桶轻微堵塞气压疏通</a><span class="rank-heat">4.7 · 880</span></li>
+            <li><span class="rank-no">5</span><a href="/#featured">手摇疏通弹簧深层推进</a><span class="rank-heat">4.8 · 820</span></li>
+            <li><span class="rank-no">6</span><a href="/#featured">阳台洗衣机排水返水处理</a><span class="rank-heat">4.6 · 740</span></li>
+            <li><span class="rank-no">7</span><a href="/#featured">老小区铸铁管养护注意</a><span class="rank-heat">4.7 · 690</span></li>
+            <li><span class="rank-no">8</span><a href="/#featured">酶制剂疏通剂日常养护</a><span class="rank-heat">4.5 · 610</span></li>
+            <li><span class="rank-no">9</span><a href="/#deep">地漏防臭芯密封对比</a><span class="rank-heat">4.6 · 570</span></li>
+            <li><span class="rank-no">10</span><a href="/#guide">月度管道养护清单</a><span class="rank-heat">4.8 · 530</span></li>
+          </ol>
+        </section>
+
+        <!-- 12. 条目时间线 -->
+        <section class="panel" id="timeline" aria-labelledby="timeline-title">
+          <div class="section-head">
+            <h2 id="timeline-title">条目时间线</h2>
+            <span class="more">近期归档</span>
+          </div>
+          <ul class="timeline">
+            <li><strong>厨房重油堵塞处理更新</strong><span>2026-11-25 · 新增操作顺序与温度建议</span></li>
+            <li><strong>地漏防臭芯选购补充</strong><span>2026-11-23 · 硅胶芯与磁吸芯对比</span></li>
+            <li><strong>疏通弹簧规格表发布</strong><span>2026-11-21 · 6mm 至 12mm</span></li>
+            <li><strong>洗衣机返水改造案例</strong><span>2026-11-18 · 改造前后对比</span></li>
+            <li><strong>疏通剂安全提醒</strong><span>2026-11-15 · 酸碱混用风险</span></li>
+            <li><strong>老房铸铁管专题</strong><span>2026-11-12 · 腐蚀判定与报修要点</span></li>
+          </ul>
+        </section>
+
+      </div>
+
+      <!-- 右侧辅助栏 -->
+      <aside class="sidebar-right" aria-label="辅助栏">
+        <div class="panel" style="padding:18px 16px;">
+          <div class="side-title">内容查找</div>
+          <div class="search-box">
+            <input type="search" id="localSearch" placeholder="搜索条目名，如 地漏" aria-label="搜索本站条目">
+            <button class="btn btn-primary" type="button" id="searchBtn">查找</button>
+          </div>
+          <div class="search-result-info" id="searchInfo"></div>
+          <div class="no-result" id="noResult">未找到匹配的可见条目，换个词试试。</div>
+        </div>
+
+        <div class="panel" style="padding:18px 16px;">
+          <div class="side-title">更新流</div>
+          <ul class="rank-list">
+            <li><a href="/#latest">厨房重油堵塞处理</a><span class="rank-heat">今天</span></li>
+            <li><a href="/#latest">地漏防臭芯选购</a><span class="rank-heat">今天</span></li>
+            <li><a href="/#latest">马桶法兰圈更换</a><span class="rank-heat">昨天</span></li>
+            <li><a href="/#latest">疏通弹簧规格表</a><span class="rank-heat">11-23</span></li>
+            <li><a href="/#latest">洗衣机返水案例</a><span class="rank-heat">11-22</span></li>
+            <li><a href="/#latest">下水管异味排查</a><span class="rank-heat">11-21</span></li>
+          </ul>
+        </div>
+
+        <div class="panel" style="padding:18px 16px;">
+          <div class="side-title">常用工具</div>
+          <ul class="rank-list">
+            <li><a href="/#deep">皮搋子</a><span class="rank-heat">物理</span></li>
+            <li><a href="/#deep">气压疏通器</a><span class="rank-heat">物理</span></li>
+            <li><a href="/#deep">手摇弹簧</a><span class="rank-heat">物理</span></li>
+            <li><a href="/#deep">碱性疏通剂</a><span class="rank-heat">化学</span></li>
+            <li><a href="/#deep">酶制剂</a><span class="rank-heat">化学</span></li>
+            <li><a href="/#guide">地漏滤网</a><span class="rank-heat">养护</span></li>
+          </ul>
+        </div>
+      </aside>
+
+    </div>
+  </main>
+
+  <!-- 页尾 -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">
+            <span class="brand-mark" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M5 8h9a3 3 0 0 1 3 3v1" stroke="#ffd9a8" stroke-width="2" stroke-linecap="round"/>
+                <path d="M5 8v7a3 3 0 0 0 3 3h2" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+                <circle cx="17.5" cy="12.5" r="2.2" stroke="#ffd9a8" stroke-width="2"/>
+                <path d="M9 3.5v2.5" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </span>
+            帮姐姐疏通下水管
+          </div>
+          <p>整理家庭排水管道的疏通方法、工具选择与养护节奏。内容按具体位置和条目组织，适合租房族、家庭住户与物业新手参考。</p>
+        </div>
+        <div class="footer-col">
+          <h4>内容板块</h4>
+          <ul>
+            <li><a href="/#overview">领域概览</a></li>
+            <li><a href="/#featured">精选案例</a></li>
+            <li><a href="/#latest">最新更新</a></li>
+            <li><a href="/#deep">深度解析</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>实用参考</h4>
+          <ul>
+            <li><a href="/#guide">体验指南</a></li>
+            <li><a href="/#faq">常见问题</a></li>
+            <li><a href="/#categories">分类入口</a></li>
+            <li><a href="/#rank">热门榜单</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>社区</h4>
+          <ul>
+            <li><a href="/#comments">用户评论</a></li>
+            <li><a href="/#news">相关资讯</a></li>
+            <li><a href="/#related">相关推荐</a></li>
+            <li><a href="/#timeline">条目时间线</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 帮姐姐疏通下水管 · 内容为示例条目，操作请结合自家管材实际情况判断</span>
+        <span>最近更新：2026-11-25</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var searchInput = document.getElementById('localSearch');
+      var searchBtn = document.getElementById('searchBtn');
+      var searchInfo = document.getElementById('searchInfo');
+      var noResult = document.getElementById('noResult');
+
+      if (!searchInput || !searchBtn) return;
+
+      function clearMarks() {
+        var marked = document.querySelectorAll('mark[data-local-search]');
+        marked.forEach(function (m) {
+          var parent = m.parentNode;
+          if (parent) {
+            parent.replaceChild(document.createTextNode(m.textContent), m);
+            parent.normalize();
+          }
+        });
+      }
+
+      function runSearch() {
+        clearMarks();
+        var q = searchInput.value.trim();
+        if (!q) {
+          if (searchInfo) searchInfo.textContent = '';
+          if (noResult) noResult.style.display = 'none';
+          return;
+        }
+        var scope = document.querySelector('main');
+        if (!scope) return;
+        var walker = document.createTreeWalker(scope, NodeFilter.SHOW_TEXT, {
+          acceptNode: function (node) {
+            if (!node.nodeValue.trim()) return NodeFilter.FILTER_REJECT;
+            var p = node.parentNode;
+            if (!p) return NodeFilter.FILTER_REJECT;
+            var tag = p.nodeName.toLowerCase();
+            if (tag === 'script' || tag === 'style' || tag === 'svg' || tag === 'mark') return NodeFilter.FILTER_REJECT;
+            return node.nodeValue.indexOf(q) !== -1 ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_REJECT;
+          }
+        });
+        var matches = [];
+        var n;
+        while ((n = walker.nextNode())) { matches.push(n); }
+
+        if (!matches.length) {
+          if (searchInfo) searchInfo.textContent = '';
+          if (noResult) noResult.style.display = 'block';
+          return;
+        }
+
+        if (noResult) noResult.style.display = 'none';
+        var total = 0;
+        matches.forEach(function (node) {
+          var text = node.nodeValue;
+          var frag = document.createDocumentFragment();
+          var idx = 0;
+          var lower = text.toLowerCase();
+          var qLower = q.toLowerCase();
+          var pos;
+          while ((pos = lower.indexOf(qLower, idx)) !== -1) {
+            if (pos > idx) frag.appendChild(document.createTextNode(text.slice(idx, pos)));
+            var mark = document.createElement('mark');
+            mark.setAttribute('data-local-search', '1');
+            mark.style.background = '#fbe9dd';
+            mark.style.color = '#a8511c';
+            mark.style.borderRadius = '3px';
+            mark.style.padding = '0 2px';
+            mark.appendChild(document.createTextNode(text.slice(pos, pos + q.length)));
+            frag.appendChild(mark);
+            idx = pos + q.length;
+            total++;
+          }
+          if (idx < text.length) frag.appendChild(document.createTextNode(text.slice(idx)));
+          if (node.parentNode) node.parentNode.replaceChild(frag, node);
+        });
+
+        if (searchInfo) searchInfo.textContent = '找到 ' + total + ' 处与“' + q + '”相关的内容';
+      }
+
+      searchBtn.addEventListener('click', runSearch);
+      searchInput.addEventListener('keydown', function (e) {
+        if (e.key === 'Enter') { e.preventDefault(); runSearch(); }
+      });
+      searchInput.addEventListener('input', function () {
+        if (!searchInput.value.trim()) {
+          clearMarks();
+          if (searchInfo) searchInfo.textContent = '';
+          if (noResult) noResult.style.display = 'none';
+        }
+      });
+    })();
+  </script>
+
+</body>
+  </html>
